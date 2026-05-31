@@ -1,0 +1,16 @@
+INSERT INTO venues (venue_name, city, country) VALUES
+('M. A. Chidambaram Stadium', 'Chennai', 'India'),
+('Arun Jaitley Stadium', 'New Delhi', 'India'),
+('ACA-VDCA Cricket Stadium', 'Visakhapatnam', 'India'),
+('Narendra Modi Stadium', 'Ahmedabad', 'India'),
+('Eden Gardens', 'Kolkata', 'India'),
+('BRSABV Ekana Cricket Stadium', 'Lucknow', 'India'),
+('Wankhede Stadium', 'Mumbai', 'India'),
+('Maharaja Yadavindra Singh International Cricket Stadium', 'New Chandigarh', 'India'),
+('HPCA Stadium', 'Dharamshala', 'India'),
+('Sawai Mansingh Stadium', 'Jaipur', 'India'),
+('Barsapara Cricket Stadium', 'Guwahati', 'India'),
+('M. Chinnaswamy Stadium', 'Bengaluru', 'India'),
+('Rajiv Gandhi International Stadium', 'Hyderabad', 'India'),
+('Rajiv Gandhi International Stadium', 'Hyderabad', 'India'),
+('Eden Gardens', 'Kolkata', 'India');
